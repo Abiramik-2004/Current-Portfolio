@@ -972,7 +972,7 @@
                class="text-orange
                       hover:underline">
 
-                View All Projects →
+                View on GitHub →
 
             </a>
 
@@ -980,166 +980,17 @@
 
 
 
-        <div class="grid
-                    lg:grid-cols-3
-                    gap-6">
+        <div id="projectGrid"
+             class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        </div>
 
-
-            <!-- Project 1 -->
-
-            <div class="project-card reveal">
-
-                <div class="project-image">
-
-                    <img src="assets/project1.jpg"
-                         alt="Portfolio project">
-
-                    <div class="project-overlay">
-
-                        <a href="https://github.com/Abiramik-2004/Echoknight">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="p-6">
-
-                    <span class="project-category">
-                        GAME DEVELOPMENT
-                    </span>
-
-                    <h3>
-                        Voice recognization-Based Chess Game
-                    </h3>
-
-                    <p>
-                        A chess game controlled entirely
-                        by voice, featuring an AI opponent
-                        and 3D-modeled pieces.
-                    </p>
-
-                    <div class="flex flex-wrap gap-2 mt-5">
-
-                        <span class="tag">C#</span>
-                        <span class="tag">AI Opponent</span>
-                        <span class="tag">Voice Recognition</span>
-                        <span class="tag">Unity</span>
-                        <span class="tag">Blender</span>
-
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- Project 2 -->
-
-            <div class="project-card reveal">
-
-                <div class="project-image">
-
-                    <img src="assets/project2.jpg"
-                         alt="Dashboard project">
-
-                    <div class="project-overlay">
-
-                        <a href="https://github.com/Abiramik-2004/Blind_Assistance">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="p-6">
-
-                    <span class="project-category">
-                        FULL STACK
-                    </span>
-
-                    <h3>
-                        voice-based AI Blind Assistant
-                    </h3>
-
-                    <p>
-                        An AI-powered assistant that helps
-                        visually impaired users navigate
-                        and identify surroundings via voice.
-                    </p>
-
-                    <div class="flex flex-wrap gap-2 mt-5">
-
-                        <span class="tag">OpenCV</span>
-                        <span class="tag">HTML</span>
-                        <span class="tag">API</span>
-                        <span class="tag">Python</span>
-                        <span class="tag">voice recognition</span>
-                        <span class="tag">Voice Assistant</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">Map Integration</span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- Project 3 -->
-
-            <div class="project-card reveal">
-
-                <div class="project-image">
-
-                    <img src="assets/project3.jpg"
-                         alt="Weather application">
-
-                    <div class="project-overlay">
-
-                        <a href="https://weatherappbyabi.netlify.app/">
-                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="p-6">
-
-                    <span class="project-category">
-                        WEB APP
-                    </span>
-
-                    <h3>
-                        Weather Forecast
-                    </h3>
-
-                    <p>
-                        A clean, responsive weather app
-                        delivering real-time forecasts
-                        via a live weather API.
-                    </p>
-
-                    <div class="flex flex-wrap gap-2 mt-5">
-
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">API</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">HTML</span>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+        <div class="text-center mt-12">
+            <button id="toggleProjects" class="orange-btn" type="button"
+                    aria-expanded="false" aria-controls="projectGrid">
+                <span id="toggleText">Show More</span>
+                <i id="toggleIcon" class="fa-solid fa-chevron-down"></i>
+            </button>
+            <p id="projectCount" class="text-gray-500 text-sm mt-4"></p>
         </div>
 
     </div>

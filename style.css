@@ -823,3 +823,56 @@ form textarea {
     }
 
 }
+
+/* =====================================================
+   PROJECTS - SHOW MORE / LESS
+===================================================== */
+
+.project-card { display:flex; flex-direction:column; }
+.project-card .p-6 { display:flex; flex-direction:column; flex:1; }
+.project-card.is-hidden { display:none; }
+.project-card.fade-in { animation: projectIn .5s ease both; }
+
+@keyframes projectIn {
+    from { opacity:0; transform: translateY(24px); }
+    to   { opacity:1; transform: translateY(0); }
+}
+
+.project-image.icon-only {
+    height: 150px;
+    display:flex; align-items:center; justify-content:center;
+    background: linear-gradient(135deg, rgba(255,107,0,.25), #0b0b0b 70%);
+    font-size: 48px; color:#ff6b00;
+}
+
+.live-badge, .client-badge {
+    position:absolute; top:12px; left:12px; z-index:2;
+    padding:5px 10px; border-radius:999px;
+    font-size:10px; font-weight:700; letter-spacing:1px;
+    display:inline-flex; align-items:center; gap:6px;
+}
+.live-badge { background:#ff6b00; color:#050505; }
+.live-badge::before {
+    content:""; width:6px; height:6px; border-radius:50%;
+    background:#050505; animation: pulseGlow 1.5s infinite;
+}
+.client-badge { background:#151515; color:#ff8c32; border:1px solid rgba(255,107,0,.4); }
+
+.project-features {
+    margin-top:12px; padding-left:16px; list-style:disc;
+    color:#888; font-size:12px; line-height:1.8;
+}
+
+.project-links { display:flex; flex-wrap:wrap; gap:14px; margin-top:auto; padding-top:20px; }
+.project-links a {
+    font-size:12px; font-weight:600; color:#ff6b00;
+    display:inline-flex; align-items:center; gap:6px;
+}
+.project-links a:hover { text-decoration:underline; }
+.project-links a.live-link {
+    background:#ff6b00; color:#050505; padding:7px 12px; border-radius:6px;
+}
+.project-links a.live-link:hover { text-decoration:none; opacity:.9; }
+
+#toggleIcon { transition: transform .3s; }
+#toggleProjects[aria-expanded="true"] #toggleIcon { transform: rotate(180deg); }
