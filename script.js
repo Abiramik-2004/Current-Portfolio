@@ -461,11 +461,14 @@ const GH = "https://github.com/Abiramik-2004/";
    and move it to the top of this list. */
 const projects = [
     {
-        title: "Weather App", category: "WEB APP", icon: "fa-cloud-sun",
-        image: "assets/project3.jpg",
-        desc: "A web application that retrieves real-time weather information for user-selected locations.",
-        tags: ["HTML", "CSS", "JavaScript", "OpenWeatherMap API"],
-        live: "https://weatherappbyabi.netlify.app/", repo: GH + "WeatherApp"
+    title: "InterviewFly",
+    category: "DESKTOP APP",
+    icon: "fa-laptop-code",
+    image: "assets/image13.png",
+    desc: "An AI-powered interview preparation application that helps users practice technical and behavioral interviews, analyze coding problems, import resumes, and receive AI-generated feedback using multiple AI providers.",
+    tags: ["React", "TypeScript", "Vite", "Electron", "Groq API", "Gemini API", "OpenRouter", "Deepgram", "Vitest"],
+    live: "https://interviewfly.vercel.app/",
+    repo: GH + "InterviewFly"
     },
     {
         title: "YatraTrails", category: "CLIENT PROJECT", icon: "fa-plane-departure",
@@ -482,6 +485,13 @@ const projects = [
         features: ["Ticket creation, updating and deletion", "Status management", "User and admin ticket handling"],
         tags: ["CRUD", "Assignment"],
         live: "https://ticket-management-system-xwv7.onrender.com/",repo: GH + "Ticket-Management-System"
+    },
+    {
+        title: "Weather App", category: "WEB APP", icon: "fa-cloud-sun",
+        image: "assets/project3.jpg",
+        desc: "A web application that retrieves real-time weather information for user-selected locations.",
+        tags: ["HTML", "CSS", "JavaScript", "OpenWeatherMap API"],
+        live: "https://weatherappbyabi.netlify.app/", repo: GH + "WeatherApp"
     },
     {
         title: "Blind Assistance System", category: "AI / COMPUTER VISION", icon: "fa-eye",
